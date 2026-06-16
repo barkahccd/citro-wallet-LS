@@ -1,5 +1,5 @@
 Cara Install
-- Download file: citro.js (https://lapakshare.xyz/)
+- Download file: citro.js
 - Create data.txt:
 Format:
    query_id=xxx
